@@ -21,6 +21,7 @@ const ARCHIVE_LINKS = [
   { href: FF_ARCHIVE_URL, label: "분노의 질주 아카이브" },
   { href: MI_ARCHIVE_URL, label: "미션 임파서블 아카이브" },
   { href: JOHNWICK_ARCHIVE_URL, label: "존 윅 아카이브" },
+  { href: "https://nadoo-motorcycle.vercel.app/?utm_source=usa-motors&utm_medium=footer&utm_campaign=nadoo-motorcycle", label: "나두모터사이클" },
 ];
 
 export function Footer() {
