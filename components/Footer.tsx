@@ -1,4 +1,5 @@
 import { CoupangBanner } from "@/components/CoupangBanner";
+import { YoutubeTrafficPromo } from "@/components/YoutubeTrafficPromo";
 import Link from "next/link";
 import { PartsCta } from "@/components/PartsCta";
 import {
@@ -62,6 +63,7 @@ export function Footer() {
               </a>
             ))}
           </nav>
+          <YoutubeTrafficPromo />
         </div>
         <PartsCta campaign="footer" />
       </div>

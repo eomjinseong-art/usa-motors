@@ -21,6 +21,11 @@ export const FF_ARCHIVE_URL = "https://ff-archive.vercel.app";
 export const MI_ARCHIVE_URL = "https://mi-archive.vercel.app";
 export const JOHNWICK_ARCHIVE_URL = "https://johnwick-archive.vercel.app";
 
+/** 나두 유튜브 신호등 — AI summaries rated green / yellow / red. */
+export const TRAFFIC_CAR_URL = "https://nadoo-traffic-car.vercel.app";
+export const TRAFFIC_REALESTATE_URL = "https://nadoo-traffic-realestate.vercel.app";
+export const TRAFFIC_COIN_URL = "https://nadoo-traffic-coin.vercel.app";
+
 export function partsHref(campaign: string) {
   const url = new URL(PARTS_ORIGIN);
   url.searchParams.set("utm_source", "usa-motors");
